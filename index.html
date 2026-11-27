@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asim Rafique Card House | Bespoke Wedding Cards in Pakistan</title>
+  <meta name="description" content="Custom foil invitations, acrylic cards and Bidh boxes delivered nationwide across Pakistan. Order on WhatsApp from Asim Rafique Card House.">
+  <meta name="theme-color" content="#0F3D2E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F3D2E'/%3E%3Cpath d='M18 52V30C18 20 28 18 32 10C36 18 46 20 46 30V52Z' fill='none' stroke='%23D4AF37' stroke-width='4'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emerald: { brand: '#0F3D2E', deep: '#092A1F' },
+            gold: { DEFAULT: '#D4AF37', light: '#EBD58A', ink: '#7D6118' },
+            ivory: '#FAF8F5'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Jost', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    section[id], footer[id] { scroll-margin-top: 84px; }
+    :focus-visible { outline: 3px solid #D4AF37; outline-offset: 3px; }
+
+    .btn-gold {
+      background: linear-gradient(120deg, #C29B27, #EBD58A 45%, #D4AF37 70%, #C29B27);
+      background-size: 200% 100%;
+      color: #092A1F;
+      transition: background-position .5s ease, box-shadow .3s ease;
+    }
+    .btn-gold:hover { background-position: 100% 0; box-shadow: 0 8px 24px -8px rgba(212,175,55,.7); }
+
+    /* Hero: faint eight-point star lattice */
+    .lattice {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72' fill='none' stroke='%23D4AF37' stroke-opacity='.11'%3E%3Cpath d='M21 21h30v30H21zM36 14.8 57.2 36 36 57.2 14.8 36zM0 36h14.8M57.2 36H72M36 0v14.8M36 57.2V72'/%3E%3C/svg%3E");
+    }
+
+    /* Hero invitation suite */
+    .suite { perspective: 1200px; }
+    .invite {
+      transform: rotateY(var(--ry, -6deg)) rotateX(var(--rx, 2deg));
+      transition: transform .25s ease-out;
+    }
+    .foil-text {
+      background: linear-gradient(110deg, #8C6B14 20%, #D4AF37 38%, #E6C65A 50%, #D4AF37 62%, #8C6B14 80%);
+      background-size: 250% 100%;
+      background-position: var(--shine, 10%) 0;
+      -webkit-background-clip: text; background-clip: text;
+      color: transparent;
+      animation: sheen 2.4s ease-out .4s 1 backwards;
+    }
+    @keyframes sheen { from { background-position: 100% 0; } }
+    .urdu { font-family: 'Noto Nastaliq Urdu', serif; line-height: 2.2; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .foil-text { animation: none; }
+      .invite { transition: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-ivory font-sans text-emerald-brand antialiased">
+
+  <!-- Shared gold gradient for the illustrations -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#A9841F"/>
+        <stop offset=".45" stop-color="#F2DF9B"/>
+        <stop offset="1" stop-color="#B8922B"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="sticky top-0 z-50 border-b border-gold/40 bg-emerald-brand/95 backdrop-blur">
+    <nav class="mx-auto flex h-[72px] max-w-6xl items-center justify-between gap-3 px-4 sm:px-6" aria-label="Main">
+      <a href="#home" class="font-serif text-[15px] leading-tight text-ivory sm:text-xl">Asim Rafique Card House</a>
+
+      <div class="hidden items-center gap-8 text-sm text-ivory/80 lg:flex">
+        <a href="#collection" class="hover:text-gold">Collection</a>
+        <a href="#why-us" class="hover:text-gold">Why Choose Us</a>
+        <a href="#contact" class="hover:text-gold">Contact</a>
+      </div>
+
+      <a href="https://wa.me/923037110993?text=Hello!%20I%20would%20like%20to%20order%20from%20Asim%20Rafique%20Card%20House."
+         target="_blank" rel="noopener noreferrer"
+         class="btn-gold inline-flex shrink-0 items-center gap-2 rounded-full px-3.5 py-2.5 text-xs font-semibold sm:px-5 sm:text-sm">
+        Order on WhatsApp
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="relative overflow-hidden bg-emerald-brand text-ivory">
+      <div class="lattice absolute inset-0" aria-hidden="true"></div>
+
+      <div class="relative mx-auto grid max-w-6xl items-center gap-14 px-4 py-16 sm:px-6 md:py-24 lg:grid-cols-[1.15fr_.85fr]">
+        <div class="text-center lg:text-left">
+          <h1 class="font-serif text-4xl font-medium leading-[1.15] sm:text-5xl lg:text-6xl">
+            Bespoke Wedding Cards &amp; Luxury Packaging
+          </h1>
+          <p class="mx-auto mt-6 max-w-xl text-lg font-light leading-relaxed text-ivory/85 lg:mx-0">
+            Custom Foil Invitations, Acrylic Cards &amp; Bidh Boxes Delivered Nationwide Across Pakistan
+          </p>
+          <div class="mt-10">
+            <a href="#collection" class="btn-gold inline-block rounded-full px-9 py-4 text-base font-semibold">View Collection</a>
+          </div>
+        </div>
+
+        <!-- Invitation suite artwork -->
+        <div class="suite relative mx-auto w-full max-w-[340px]" id="suite" aria-hidden="true">
+          <div class="absolute inset-x-2 bottom-2 top-10 rotate-6 rounded-md border border-gold/50 bg-emerald-deep shadow-2xl"></div>
+          <div class="invite relative rounded-md bg-ivory p-3 shadow-[0_30px_60px_-15px_rgba(0,0,0,.6)]">
+            <div class="relative aspect-[5/7]">
+              <svg viewBox="0 0 300 420" class="absolute inset-0 h-full w-full" fill="none" stroke="url(#foil)">
+                <rect x="4" y="4" width="292" height="412" stroke-width="2"/>
+                <rect x="11" y="11" width="278" height="398" stroke-width=".75"/>
+                <path d="M34 392V160C34 112 62 100 96 86C124 74 142 58 150 34C158 58 176 74 204 86C238 100 266 112 266 160V392Z" stroke-width="2"/>
+                <path d="M42 384V162C42 120 68 108 100 94C126 83 142 69 150 52C158 69 174 83 200 94C232 108 258 120 258 162V384Z" stroke-width=".75"/>
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center px-8 pt-10 text-center sm:px-12">
+                <p class="urdu foil-text whitespace-nowrap px-2 text-3xl sm:text-4xl" lang="ur" dir="rtl">شادی مبارک</p>
+                <svg viewBox="0 0 120 16" class="my-4 w-28" fill="url(#foil)">
+                  <path d="M60 0l8 8-8 8-8-8z"/><path d="M0 7.5h44v1H0zM76 7.5h44v1H76z"/>
+                </svg>
+                <p class="font-serif text-xl italic text-emerald-brand">Mehndi, Barat<br>&amp; Walima</p>
+                <p class="mt-4 text-sm text-emerald-brand/70">Crafted to your design</p>
+              </div>
+            </div>
+          </div>
+          <!-- Wax seal -->
+          <div class="absolute -bottom-6 -left-4 grid h-20 w-20 place-items-center rounded-full border-4 border-gold-light/60 bg-gradient-to-br from-gold-light via-gold to-[#9C7A1C] shadow-xl">
+            <span class="font-serif text-xl text-emerald-deep">AR</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCT SHOWCASE ============ -->
+    <section id="collection" class="px-4 py-20 sm:px-6 md:py-28">
+      <div class="mx-auto max-w-6xl">
+        <div class="mx-auto max-w-2xl text-center">
+          <h2 class="font-serif text-3xl font-medium sm:text-4xl">Our Collection</h2>
+          <p class="mt-4 text-lg font-light text-emerald-brand/75">
+            Choose a style and message us on WhatsApp with your names, dates and quantity.
+          </p>
+        </div>
+
+        <!--
+          TO USE REAL PHOTOS: inside any card, replace the whole <svg>...</svg> with
+          <img src="your-photo.jpg" alt="Describe the card" class="h-full w-full object-cover" loading="lazy">
+        -->
+        <div class="mt-14 grid gap-7 md:grid-cols-2 lg:grid-cols-6">
+
+          <!-- 1. Gold foil -->
+          <article class="flex flex-col overflow-hidden rounded-lg border border-gold/35 bg-white transition-shadow hover:shadow-xl lg:col-span-2">
+            <div class="h-64 bg-emerald-brand">
+              <svg viewBox="0 0 400 260" class="h-full w-full" role="img" aria-label="Illustration of a gold foil wedding card">
+                <rect x="130" y="28" width="140" height="204" rx="3" fill="#092A1F" stroke="url(#foil)" stroke-width="2"/>
+                <g fill="none" stroke="url(#foil)">
+                  <path d="M146 218V112c0-22 14-28 30-35 14-6 21-14 24-27 3 13 10 21 24 27 16 7 30 13 30 35v106z" stroke-width="1.5"/>
+                  <circle cx="200" cy="140" r="26"/>
+                  <path d="M200 106l24 34-24 34-24-34zM166 140l34-24 34 24-34 24z"/>
+                  <path d="M172 192h56M182 202h36" stroke-width="2"/>
+                </g>
+              </svg>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="font-serif text-xl font-semibold">Custom Gold-Foil Wedding Cards</h3>
+              <p class="mt-2 font-light text-emerald-brand/75">Names, motifs and borders finished in gleaming gold foil.</p>
+              <p class="mb-5 mt-auto pt-5 font-medium text-gold-ink">From Rs. 150 / card</p>
+              <a href="https://wa.me/923037110993?text=Hello!%20I%20am%20interested%20in%20Custom%20Gold-Foil%20Wedding%20Cards%20from%20Asim%20Rafique%20Card%20House." target="_blank" rel="noopener noreferrer" class="block rounded-full bg-emerald-brand px-4 py-3 text-center text-sm font-medium text-ivory transition-colors hover:bg-gold hover:text-emerald-deep">Order / Inquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- 2. Acrylic -->
+          <article class="flex flex-col overflow-hidden rounded-lg border border-gold/35 bg-white transition-shadow hover:shadow-xl lg:col-span-2">
+            <div class="h-64 bg-gradient-to-br from-[#DCE6E1] to-[#B9CCC3]">
+              <svg viewBox="0 0 400 260" class="h-full w-full" role="img" aria-label="Illustration of a clear acrylic invitation">
+                <rect x="96" y="52" width="132" height="184" rx="6" fill="#0F3D2E" transform="rotate(-9 162 144)"/>
+                <rect x="156" y="28" width="144" height="204" rx="8" fill="#fff" fill-opacity=".48" stroke="#fff" stroke-width="2.5"/>
+                <path d="M168 40h52l-52 92z" fill="#fff" fill-opacity=".45"/>
+                <g fill="none" stroke="url(#foil)" stroke-width="2">
+                  <circle cx="228" cy="104" r="34"/><circle cx="228" cy="104" r="27" stroke-width="1"/>
+                  <path d="M194 164h68M204 178h48M214 192h28"/>
+                </g>
+                <text x="228" y="113" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-size="26" fill="#0F3D2E">A&amp;R</text>
+              </svg>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="font-serif text-xl font-semibold">Acrylic Wedding Invitations</h3>
+              <p class="mt-2 font-light text-emerald-brand/75">Sleek, glass-like invitations made to feel like a keepsake.</p>
+              <p class="mb-5 mt-auto pt-5 font-medium text-gold-ink">From Rs. 450 / card</p>
+              <a href="https://wa.me/923037110993?text=Hello!%20I%20am%20interested%20in%20Acrylic%20Wedding%20Invitations%20from%20Asim%20Rafique%20Card%20House." target="_blank" rel="noopener noreferrer" class="block rounded-full bg-emerald-brand px-4 py-3 text-center text-sm font-medium text-ivory transition-colors hover:bg-gold hover:text-emerald-deep">Order / Inquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- 3. Floral save the date -->
+          <article class="flex flex-col overflow-hidden rounded-lg border border-gold/35 bg-white transition-shadow hover:shadow-xl lg:col-span-2">
+            <div class="h-64 bg-[#F1E4DC]">
+              <svg viewBox="0 0 400 260" class="h-full w-full" role="img" aria-label="Illustration of a floral Save the Date card">
+                <rect x="124" y="30" width="152" height="200" rx="3" fill="#FAF8F5" stroke="url(#foil)" stroke-width="1.5"/>
+                <defs>
+                  <g id="bloom">
+                    <g fill="#C9837A">
+                      <ellipse cy="-13" rx="9" ry="13"/>
+                      <ellipse cy="-13" rx="9" ry="13" transform="rotate(72)"/>
+                      <ellipse cy="-13" rx="9" ry="13" transform="rotate(144)"/>
+                      <ellipse cy="-13" rx="9" ry="13" transform="rotate(216)"/>
+                      <ellipse cy="-13" rx="9" ry="13" transform="rotate(288)"/>
+                    </g>
+                    <circle r="7" fill="#D4AF37"/>
+                  </g>
+                </defs>
+                <g fill="#3F6B55">
+                  <path d="M138 66q34-4 46 20-34 6-46-20zM130 76q-4 34 22 48 8-34-22-48zM262 194q-34 4-46-20 34-6 46 20zM270 184q4-34-22-48-8 34 22 48z"/>
+                </g>
+                <use href="#bloom" x="134" y="52"/>
+                <use href="#bloom" transform="translate(170 40) scale(.65)"/>
+                <use href="#bloom" x="266" y="208"/>
+                <use href="#bloom" transform="translate(230 220) scale(.65)"/>
+                <g text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" fill="#0F3D2E" font-size="25">
+                  <text x="200" y="122">Save</text><text x="200" y="150">the Date</text>
+                </g>
+                <path d="M174 166h52" stroke="url(#foil)" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="font-serif text-xl font-semibold">Save the Date Floral Suites</h3>
+              <p class="mt-2 font-light text-emerald-brand/75">Soft floral designs that announce your celebration early.</p>
+              <p class="mb-5 mt-auto pt-5 font-medium text-gold-ink">From Rs. 120 / card</p>
+              <a href="https://wa.me/923037110993?text=Hello!%20I%20am%20interested%20in%20Save%20the%20Date%20Floral%20Suites%20from%20Asim%20Rafique%20Card%20House." target="_blank" rel="noopener noreferrer" class="block rounded-full bg-emerald-brand px-4 py-3 text-center text-sm font-medium text-ivory transition-colors hover:bg-gold hover:text-emerald-deep">Order / Inquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- 4. Bidh and favour boxes -->
+          <article class="flex flex-col overflow-hidden rounded-lg border border-gold/35 bg-white transition-shadow hover:shadow-xl lg:col-span-3">
+            <div class="h-64 bg-[#EFE7D4]">
+              <svg viewBox="0 0 400 260" class="h-full w-full" role="img" aria-label="Illustration of Bidh and favour boxes with gold ribbon">
+                <ellipse cx="205" cy="224" rx="140" ry="12" fill="#0F3D2E" fill-opacity=".14"/>
+                <!-- large box -->
+                <rect x="104" y="118" width="130" height="102" fill="#0F3D2E"/>
+                <rect x="96" y="96" width="146" height="30" rx="2" fill="#15503D"/>
+                <rect x="159" y="96" width="20" height="124" fill="url(#foil)"/>
+                <path d="M169 96c-12-34-52-34-44-12 5 13 28 14 44 12zm0 0c12-34 52-34 44-12-5 13-28 14-44 12z" fill="none" stroke="url(#foil)" stroke-width="7"/>
+                <!-- small box -->
+                <rect x="252" y="162" width="70" height="60" fill="#FAF8F5" stroke="url(#foil)" stroke-width="2"/>
+                <rect x="246" y="148" width="82" height="18" rx="2" fill="#fff" stroke="url(#foil)" stroke-width="2"/>
+                <rect x="281" y="148" width="12" height="74" fill="url(#foil)"/>
+                <circle cx="287" cy="143" r="7" fill="url(#foil)"/>
+              </svg>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="font-serif text-xl font-semibold">Custom Bidh &amp; Favour Boxes</h3>
+              <p class="mt-2 font-light text-emerald-brand/75">Elegant boxes matched to your invitation, ready for your guests.</p>
+              <p class="mb-5 mt-auto pt-5 font-medium text-gold-ink">From Rs. 250 / box</p>
+              <a href="https://wa.me/923037110993?text=Hello!%20I%20am%20interested%20in%20Custom%20Bidh%20%26%20Favour%20Boxes%20from%20Asim%20Rafique%20Card%20House." target="_blank" rel="noopener noreferrer" class="block rounded-full bg-emerald-brand px-4 py-3 text-center text-sm font-medium text-ivory transition-colors hover:bg-gold hover:text-emerald-deep">Order / Inquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- 5. Branding and tag sets -->
+          <article class="flex flex-col overflow-hidden rounded-lg border border-gold/35 bg-white transition-shadow hover:shadow-xl md:col-span-2 lg:col-span-3">
+            <div class="h-64 bg-emerald-deep">
+              <svg viewBox="0 0 400 260" class="h-full w-full" role="img" aria-label="Illustration of matching wedding tags and stationery">
+                <g transform="rotate(-14 130 140)">
+                  <path d="M100 66l22-22h22l22 22v150h-66z" fill="#FAF8F5"/>
+                  <circle cx="133" cy="68" r="6" fill="#092A1F"/>
+                  <path d="M133 68C120 30 90 34 84 14" fill="none" stroke="url(#foil)" stroke-width="2"/>
+                  <path d="M133 108l22 30-22 30-22-30z" fill="none" stroke="url(#foil)" stroke-width="2"/>
+                  <path d="M114 184h38M120 196h26" stroke="url(#foil)" stroke-width="2"/>
+                </g>
+                <rect x="180" y="56" width="104" height="150" rx="3" fill="#15503D" stroke="url(#foil)" stroke-width="2" transform="rotate(5 232 131)"/>
+                <text x="232" y="144" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-size="36" fill="url(#foil)" transform="rotate(5 232 131)">A&amp;R</text>
+                <circle cx="298" cy="178" r="42" fill="#FAF8F5"/>
+                <circle cx="298" cy="178" r="34" fill="none" stroke="url(#foil)" stroke-width="2" stroke-dasharray="2 5"/>
+                <text x="298" y="184" text-anchor="middle" font-family="Playfair Display, serif" font-size="17" fill="#0F3D2E">Shukriya</text>
+              </svg>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="font-serif text-xl font-semibold">Complete Wedding Branding &amp; Tag Sets</h3>
+              <p class="mt-2 font-light text-emerald-brand/75">One coordinated look across your cards, tags and wedding details.</p>
+              <p class="mb-5 mt-auto pt-5 font-medium text-gold-ink">Custom Quote</p>
+              <a href="https://wa.me/923037110993?text=Hello!%20I%20am%20interested%20in%20Complete%20Wedding%20Branding%20%26%20Tag%20Sets%20from%20Asim%20Rafique%20Card%20House." target="_blank" rel="noopener noreferrer" class="block rounded-full bg-emerald-brand px-4 py-3 text-center text-sm font-medium text-ivory transition-colors hover:bg-gold hover:text-emerald-deep">Order / Inquire on WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US ============ -->
+    <section id="why-us" class="border-y-2 border-gold bg-emerald-brand px-4 py-16 text-ivory sm:px-6">
+      <div class="mx-auto max-w-6xl">
+        <h2 class="text-center font-serif text-3xl font-medium">Why Choose Us</h2>
+        <ul class="mt-10 grid divide-y divide-gold/30 md:grid-cols-3 md:divide-x md:divide-y-0">
+          <li class="px-6 py-7 text-center md:py-2">
+            <svg viewBox="0 0 48 48" class="mx-auto h-12 w-12" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 40l4-12L32 8l8 8-20 20zM27 13l8 8M12 28l8 8"/>
+            </svg>
+            <h3 class="mt-4 font-serif text-xl text-gold-light">Custom Designs</h3>
+            <p class="mx-auto mt-2 max-w-xs font-light text-ivory/80">Your names, colours and style, designed around your celebration.</p>
+          </li>
+          <li class="px-6 py-7 text-center md:py-2">
+            <svg viewBox="0 0 48 48" class="mx-auto h-12 w-12" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+              <path d="M24 5l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/>
+            </svg>
+            <h3 class="mt-4 font-serif text-xl text-gold-light">Premium Foil &amp; Acrylic</h3>
+            <p class="mx-auto mt-2 max-w-xs font-light text-ivory/80">Rich finishes that make your invitation stand out in the hand.</p>
+          </li>
+          <li class="px-6 py-7 text-center md:py-2">
+            <svg viewBox="0 0 48 48" class="mx-auto h-12 w-12" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 12h26v23H4zM30 20h8l6 8v7H30"/><circle cx="13" cy="36" r="4" fill="#0F3D2E"/><circle cx="35" cy="36" r="4" fill="#0F3D2E"/>
+            </svg>
+            <h3 class="mt-4 font-serif text-xl text-gold-light">Nationwide Shipping Across Pakistan</h3>
+            <p class="mx-auto mt-2 max-w-xs font-light text-ivory/80">Order from any city and have your cards delivered to you.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact" class="bg-emerald-deep px-4 pb-8 pt-16 text-ivory sm:px-6">
+    <div class="mx-auto max-w-6xl">
+      <div class="grid gap-10 text-center md:grid-cols-2 md:text-left">
+        <div>
+          <p class="font-serif text-2xl text-gold">Asim Rafique Card House</p>
+          <p class="mx-auto mt-3 max-w-sm font-light text-ivory/75 md:mx-0">Bespoke wedding cards and luxury packaging, delivered nationwide across Pakistan.</p>
+        </div>
+
+        <div class="flex flex-col items-center gap-4 md:items-end">
+          <a href="https://wa.me/923037110993?text=Hello!%20I%20have%20an%20inquiry%20for%20Asim%20Rafique%20Card%20House." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 hover:text-gold">
+            <svg viewBox="0 0 24 24" class="h-6 w-6 text-gold" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 21l1.6-4.7A9 9 0 1 1 8 19.5z"/><path d="M8.5 8.5c0 4 3 7 7 7l1-1.8-2.3-1.2-1 1c-1.3-.5-2.2-1.4-2.7-2.7l1-1-1.2-2.3z"/>
+            </svg>
+            <span>WhatsApp: +92 303 7110993</span>
+          </a>
+          <a href="https://www.instagram.com/asimrafique_433/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 hover:text-gold">
+            <svg viewBox="0 0 24 24" class="h-6 w-6 text-gold" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/>
+            </svg>
+            <span>Instagram: @asimrafique_433</span>
+          </a>
+        </div>
+      </div>
+
+      <p class="mt-12 border-t border-gold/25 pt-6 text-center text-sm font-light text-ivory/60">
+        &copy; <span id="year">2026</span> Asim Rafique Card House. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Current year in the footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Tilt the hero invitation toward the pointer so the foil catches the light
+    (function () {
+      var suite = document.getElementById('suite');
+      if (!suite || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      suite.addEventListener('pointermove', function (e) {
+        var box = suite.getBoundingClientRect();
+        var x = (e.clientX - box.left) / box.width;
+        var y = (e.clientY - box.top) / box.height;
+        suite.style.setProperty('--ry', ((x - 0.5) * 16) + 'deg');
+        suite.style.setProperty('--rx', ((0.5 - y) * 12) + 'deg');
+        suite.style.setProperty('--shine', ((1 - x) * 100) + '%');
+      });
+
+      suite.addEventListener('pointerleave', function () {
+        ['--ry', '--rx', '--shine'].forEach(function (p) { suite.style.removeProperty(p); });
+      });
+    })();
+  </script>
+</body>
+</html>
